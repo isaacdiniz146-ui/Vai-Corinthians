@@ -1,1 +1,2 @@
-print("Hello, world")
+def mundial():
+    print("Flamengo tem mundial!!")
